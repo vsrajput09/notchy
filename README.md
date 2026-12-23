@@ -41,7 +41,7 @@ Only want the notch, or only dictation? Turn the other one off in Settings › G
 2. Go to **System Settings › Privacy & Security** and scroll down.
 3. Click **Open Anyway** beside Notchy, then confirm.
 
-You only do that once. Notchy has no Dock icon: look for the little creature in the menu bar. The speech model for dictation downloads the first time you open the app.
+You only do that once. From then on Notchy keeps itself up to date: it checks once a day and installs new versions while you're away from your Mac (you can turn this off in Settings › General). Notchy has no Dock icon: look for the little creature in the menu bar. The speech model for dictation downloads the first time you open the app.
 
 ### Permissions
 
@@ -56,7 +56,7 @@ macOS asks when a feature needs one. You can say no, and everything else still w
 
 ## Privacy
 
-No account and no analytics. Your speech is turned into text on your Mac and recordings aren't saved. Clipboard, dictation and focus history stay on your Mac. Notchy goes online to download the speech model, to fetch Spotify cover art, and when you ask it to open or search for something. If the speech model isn't ready, dictation can use Apple's speech recognition instead, which may send audio to Apple.
+No account and no analytics. Your speech is turned into text on your Mac and recordings aren't saved. Clipboard, dictation and focus history stay on your Mac. Notchy goes online to check this page for updates, to download the speech model, to fetch Spotify cover art, and when you ask it to open or search for something. If the speech model isn't ready, dictation can use Apple's speech recognition instead, which may send audio to Apple.
 
 ## Remove
 
