@@ -5,6 +5,8 @@
 A small app that turns the notch on your Mac into something useful. Hover over the notch to open it. On a
 Mac or monitor without a notch, move the pointer to the top middle of the screen.
 
+### [⬇ Download Notchy for Mac](https://github.com/vsrajput09/notchy/raw/main/Notchy.dmg)
+
 ![Music](docs/music.png)
 ![Focus and tools](docs/focus.png)
 
@@ -12,7 +14,7 @@ Mac or monitor without a notch, move the pointer to the top middle of the screen
 
 Needs a Mac with Apple silicon (M1 or newer) and macOS 14 or later.
 
-1. Download **Notchy.dmg** from the [latest release](https://github.com/vsrajput09/notchy/releases/latest).
+1. **[Download Notchy.dmg](https://github.com/vsrajput09/notchy/raw/main/Notchy.dmg)** (version 1.0, 5 MB).
 2. Open it and drag **Notchy** onto **Applications**.
 3. Open Notchy. macOS will say it can't check the app, because it isn't registered with Apple's paid
    developer programme. Click **Done**, then go to **System Settings › Privacy & Security**, scroll down and
