@@ -10,7 +10,7 @@ Music, focus and dictation, tucked into your Mac's notch.
 
 <sub>For Macs with Apple silicon (M1 or newer) on macOS 14 or later</sub>
 
-<img src="docs/music.png" width="420" alt="The music screen"> <img src="docs/focus.png" width="470" alt="The focus and tools screen">
+<img src="docs/music.png" width="480" alt="The music screen"><br><br> <img src="docs/focus.png" width="480" alt="The focus and tools screen">
 
 </div>
 
